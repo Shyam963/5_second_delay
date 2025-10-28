@@ -3,6 +3,9 @@
 ## Aim
 To Write an assembly language program in 8051 to generate a 5 second delay using Timer 0 in Mode 1 and toggle Port 2.7 continuously.
 
+## APPARATUS REQUIRED
+- Personal computer with Keil software
+
 ### Program
 ```
         ORG     0000H
