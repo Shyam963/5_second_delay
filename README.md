@@ -12,11 +12,17 @@ To Write an assembly language program in 8051 to generate a 5 second delay using
 
 ### ALGORITHM
 STEP1 :Initialize Port 2 as output by writing 00H to it.
+
 STEP2 :Configure Timer 0 in Mode 1 (16-bit timer mode) by loading the TMOD register with 01H.
+
 STEP3 :Load TH0 and TL0 registers with suitable values to generate a delay of approximately 50 ms (since 5 s is too long for a single timer overflow, we will repeat the 50 ms delay 100 times).
+
 STEP4 :Clear TF0 (Timer 0 overflow flag) and start Timer 0 (SETB TR0).Wait until TF0 = 1 (polling).
+
 STEP5 :Stop Timer 0 (CLR TR0) and clear TF0 (CLR TF0).
+
 STEP6 :Repeat the delay loop 100 times to achieve approximately 5 seconds total delay.
+
 STEP7 :Toggle Port 2.7 using CPL P2.7.Go back to step 3 and repeat the process indefinitely.
 ### Program
 ```
